@@ -1,0 +1,16 @@
+Romania Macroeconomic Analysis Report
+=====================================
+Analysis Date: 2025-10-27 
+Time Period: 2005 Q1 - 2024 Q4
+
+Key Statistics:
+--------------
+Average Inflation Rate: 1.19 %
+Average Interest Rate: 5.19 %
+Average Unemployment Rate: 6.94 %
+Average RON/EUR: 4.3834 
+
+Correlation with Inflation:
+Interest Rate: 0.227 
+Exchange Rate: 0.008 
+Unemployment: -0.297 

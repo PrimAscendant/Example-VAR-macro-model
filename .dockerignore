@@ -1,0 +1,7 @@
+.git
+.gitignore
+*.Rproj
+.Rproj.user
+.Rhistory
+.RData
+README.md
