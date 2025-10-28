@@ -1,0 +1,294 @@
+ROMANIA MACROECONOMIC VAR MODEL ANALYSIS
+=========================================
+Analysis date: 2025-10-28 
+
+Loading data...
+Data loaded successfully. Period: 2005 Q1 to 2024 Q4 
+
+DESCRIPTIVE STATISTICS
+=====================
+      Variable     Mean        SD   Min   Max
+1    Inflation 1.187500 1.1618814 -2.20  6.30
+2 InterestRate 5.192250 3.1110379  1.25 15.58
+3      RON/EUR 4.383375 0.4889072  3.24  4.97
+4 Unemployment 6.943750 1.4753076  4.76  9.37
+
+STATIONARITY TESTS (Augmented Dickey-Fuller)
+============================================
+Inflation p-value: 0.3856239 
+Inflation (stationary) p-value: 0.01 
+InterestRate p-value: 0.8396414 
+InterestRate (stationary) p-value: 0.05235161 
+ExchangeRate p-value: 0.5235866 
+ExchangeRate (stationary) p-value: 0.1088431 
+
+LAG SELECTION CRITERIA
+======================
+$selection
+AIC(n)  HQ(n)  SC(n) FPE(n) 
+     5      1      1      5 
+
+$criteria
+                   1             2             3             4             5
+AIC(n) -1.217843e+01 -1.224057e+01 -1.222952e+01 -1.221577e+01 -1.240681e+01
+HQ(n)  -1.192496e+01 -1.178434e+01 -1.157051e+01 -1.135399e+01 -1.134226e+01
+SC(n)  -1.154105e+01 -1.109330e+01 -1.057234e+01 -1.004869e+01 -9.729839e+00
+FPE(n)  5.144957e-06  4.857018e-06  4.966429e-06  5.143136e-06  4.399819e-06
+                   6             7             8
+AIC(n) -1.235875e+01 -1.212276e+01 -1.214104e+01
+HQ(n)  -1.109143e+01 -1.065267e+01 -1.046818e+01
+SC(n)  -9.171873e+00 -8.425983e+00 -7.934370e+00
+FPE(n)  4.868034e-06  6.653554e-06  7.267246e-06
+
+
+Selected lag length (AIC): 5 
+
+VAR MODEL SUMMARY
+=================
+
+VAR Estimation Results:
+========================= 
+Endogenous variables: Output, Inflation, InterestRate, ExchangeRate 
+Deterministic variables: const 
+Sample size: 74 
+Log Likelihood: 124.935 
+Roots of the characteristic polynomial:
+0.872 0.872 0.8426 0.8426 0.8328 0.8328 0.8227 0.8227 0.7867 0.7867 0.7862 0.7862 0.7613 0.7613 0.6621 0.6621 0.5987 0.5987 0.5033 0.5033
+Call:
+VAR(y = var_data, p = optimal_lags, type = "const")
+
+
+Estimation results for equation Output: 
+======================================= 
+Output = Output.l1 + Inflation.l1 + InterestRate.l1 + ExchangeRate.l1 + Output.l2 + Inflation.l2 + InterestRate.l2 + ExchangeRate.l2 + Output.l3 + Inflation.l3 + InterestRate.l3 + ExchangeRate.l3 + Output.l4 + Inflation.l4 + InterestRate.l4 + ExchangeRate.l4 + Output.l5 + Inflation.l5 + InterestRate.l5 + ExchangeRate.l5 + const 
+
+                 Estimate Std. Error t value Pr(>|t|)   
+Output.l1       -0.100779   0.133331  -0.756  0.45308   
+Inflation.l1     0.023164   0.036491   0.635  0.52829   
+InterestRate.l1  0.044079   0.151630   0.291  0.77242   
+ExchangeRate.l1 -2.551213   1.865064  -1.368  0.17712   
+Output.l2       -0.120572   0.134620  -0.896  0.37449   
+Inflation.l2     0.002364   0.042768   0.055  0.95612   
+InterestRate.l2 -0.012873   0.170077  -0.076  0.93995   
+ExchangeRate.l2 -1.032782   1.694169  -0.610  0.54473   
+Output.l3       -0.020084   0.125371  -0.160  0.87334   
+Inflation.l3    -0.011745   0.048833  -0.241  0.81086   
+InterestRate.l3 -0.106726   0.136700  -0.781  0.43844   
+ExchangeRate.l3 -5.889974   1.862823  -3.162  0.00259 **
+Output.l4       -0.108203   0.122984  -0.880  0.38293   
+Inflation.l4     0.018908   0.048512   0.390  0.69828   
+InterestRate.l4 -0.009873   0.130302  -0.076  0.93989   
+ExchangeRate.l4 -2.226743   1.916118  -1.162  0.25040   
+Output.l5       -0.106423   0.128684  -0.827  0.41194   
+Inflation.l5    -0.035456   0.039702  -0.893  0.37587   
+InterestRate.l5  0.019669   0.084018   0.234  0.81580   
+ExchangeRate.l5 -2.952333   1.825464  -1.617  0.11175   
+const            0.083655   0.040384   2.071  0.04320 * 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+Residual standard error: 0.2774 on 53 degrees of freedom
+Multiple R-Squared: 0.3337,	Adjusted R-squared: 0.08233 
+F-statistic: 1.327 on 20 and 53 DF,  p-value: 0.2035 
+
+
+Estimation results for equation Inflation: 
+========================================== 
+Inflation = Output.l1 + Inflation.l1 + InterestRate.l1 + ExchangeRate.l1 + Output.l2 + Inflation.l2 + InterestRate.l2 + ExchangeRate.l2 + Output.l3 + Inflation.l3 + InterestRate.l3 + ExchangeRate.l3 + Output.l4 + Inflation.l4 + InterestRate.l4 + ExchangeRate.l4 + Output.l5 + Inflation.l5 + InterestRate.l5 + ExchangeRate.l5 + const 
+
+                Estimate Std. Error t value Pr(>|t|)    
+Output.l1        0.31853    0.49176   0.648   0.5200    
+Inflation.l1    -0.57281    0.13459  -4.256 8.52e-05 ***
+InterestRate.l1 -1.16897    0.55925  -2.090   0.0414 *  
+ExchangeRate.l1  0.33740    6.87883   0.049   0.9611    
+Output.l2        0.69486    0.49651   1.399   0.1675    
+Inflation.l2    -0.29198    0.15774  -1.851   0.0697 .  
+InterestRate.l2  0.29678    0.62729   0.473   0.6381    
+ExchangeRate.l2 -0.78428    6.24853  -0.126   0.9006    
+Output.l3        0.06620    0.46240   0.143   0.8867    
+Inflation.l3    -0.10592    0.18011  -0.588   0.5590    
+InterestRate.l3 -0.08077    0.50419  -0.160   0.8733    
+ExchangeRate.l3  6.67139    6.87057   0.971   0.3360    
+Output.l4        0.46691    0.45360   1.029   0.3080    
+Inflation.l4     0.24554    0.17893   1.372   0.1758    
+InterestRate.l4 -0.02705    0.48059  -0.056   0.9553    
+ExchangeRate.l4 -3.01520    7.06713  -0.427   0.6714    
+Output.l5       -0.01768    0.47462  -0.037   0.9704    
+Inflation.l5     0.29704    0.14643   2.029   0.0475 *  
+InterestRate.l5  0.03567    0.30988   0.115   0.9088    
+ExchangeRate.l5  6.52489    6.73278   0.969   0.3369    
+const           -0.06630    0.14895  -0.445   0.6580    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+Residual standard error: 1.023 on 53 degrees of freedom
+Multiple R-Squared: 0.4313,	Adjusted R-squared: 0.2167 
+F-statistic:  2.01 on 20 and 53 DF,  p-value: 0.02233 
+
+
+Estimation results for equation InterestRate: 
+============================================= 
+InterestRate = Output.l1 + Inflation.l1 + InterestRate.l1 + ExchangeRate.l1 + Output.l2 + Inflation.l2 + InterestRate.l2 + ExchangeRate.l2 + Output.l3 + Inflation.l3 + InterestRate.l3 + ExchangeRate.l3 + Output.l4 + Inflation.l4 + InterestRate.l4 + ExchangeRate.l4 + Output.l5 + Inflation.l5 + InterestRate.l5 + ExchangeRate.l5 + const 
+
+                 Estimate Std. Error t value Pr(>|t|)    
+Output.l1        0.177709   0.115398   1.540 0.129518    
+Inflation.l1     0.048820   0.031583   1.546 0.128113    
+InterestRate.l1  0.733465   0.131236   5.589 8.10e-07 ***
+ExchangeRate.l1  1.819877   1.614216   1.127 0.264649    
+Output.l2       -0.048642   0.116514  -0.417 0.678018    
+Inflation.l2     0.186282   0.037016   5.032 5.92e-06 ***
+InterestRate.l2 -0.008681   0.147202  -0.059 0.953194    
+ExchangeRate.l2 -5.558953   1.466306  -3.791 0.000386 ***
+Output.l3       -0.016598   0.108509  -0.153 0.879005    
+Inflation.l3     0.179726   0.042265   4.252 8.63e-05 ***
+InterestRate.l3 -0.040417   0.118314  -0.342 0.733998    
+ExchangeRate.l3 -0.616043   1.612277  -0.382 0.703919    
+Output.l4       -0.165764   0.106443  -1.557 0.125349    
+Inflation.l4     0.117492   0.041987   2.798 0.007148 ** 
+InterestRate.l4 -0.048180   0.112776  -0.427 0.670952    
+ExchangeRate.l4  0.191238   1.658404   0.115 0.908632    
+Output.l5        0.237631   0.111376   2.134 0.037523 *  
+Inflation.l5     0.043741   0.034363   1.273 0.208601    
+InterestRate.l5  0.103750   0.072717   1.427 0.159516    
+ExchangeRate.l5 -3.295225   1.579942  -2.086 0.041840 *  
+const            0.027683   0.034953   0.792 0.431885    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+Residual standard error: 0.2401 on 53 degrees of freedom
+Multiple R-Squared: 0.8282,	Adjusted R-squared: 0.7634 
+F-statistic: 12.78 on 20 and 53 DF,  p-value: 8.556e-14 
+
+
+Estimation results for equation ExchangeRate: 
+============================================= 
+ExchangeRate = Output.l1 + Inflation.l1 + InterestRate.l1 + ExchangeRate.l1 + Output.l2 + Inflation.l2 + InterestRate.l2 + ExchangeRate.l2 + Output.l3 + Inflation.l3 + InterestRate.l3 + ExchangeRate.l3 + Output.l4 + Inflation.l4 + InterestRate.l4 + ExchangeRate.l4 + Output.l5 + Inflation.l5 + InterestRate.l5 + ExchangeRate.l5 + const 
+
+                  Estimate Std. Error t value Pr(>|t|)   
+Output.l1       -0.0082580  0.0097094  -0.851  0.39886   
+Inflation.l1     0.0003590  0.0026574   0.135  0.89306   
+InterestRate.l1  0.0047477  0.0110420   0.430  0.66896   
+ExchangeRate.l1  0.2158625  0.1358177   1.589  0.11793   
+Output.l2        0.0018058  0.0098033   0.184  0.85456   
+Inflation.l2    -0.0005886  0.0031145  -0.189  0.85081   
+InterestRate.l2 -0.0052888  0.0123854  -0.427  0.67110   
+ExchangeRate.l2 -0.2990402  0.1233728  -2.424  0.01880 * 
+Output.l3       -0.0020323  0.0091298  -0.223  0.82470   
+Inflation.l3    -0.0004523  0.0035561  -0.127  0.89928   
+InterestRate.l3 -0.0123392  0.0099548  -1.240  0.22061   
+ExchangeRate.l3  0.1179628  0.1356545   0.870  0.38845   
+Output.l4        0.0041371  0.0089559   0.462  0.64601   
+Inflation.l4    -0.0017907  0.0035327  -0.507  0.61433   
+InterestRate.l4  0.0177614  0.0094888   1.872  0.06675 . 
+ExchangeRate.l4  0.1140729  0.1395356   0.818  0.41729   
+Output.l5        0.0307107  0.0093710   3.277  0.00185 **
+Inflation.l5     0.0018192  0.0028912   0.629  0.53191   
+InterestRate.l5 -0.0051905  0.0061183  -0.848  0.40006   
+ExchangeRate.l5  0.1162260  0.1329339   0.874  0.38589   
+const            0.0033455  0.0029409   1.138  0.26041   
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+Residual standard error: 0.0202 on 53 degrees of freedom
+Multiple R-Squared: 0.4003,	Adjusted R-squared: 0.1739 
+F-statistic: 1.769 on 20 and 53 DF,  p-value: 0.05055 
+
+
+
+Covariance matrix of residuals:
+                 Output Inflation InterestRate ExchangeRate
+Output        0.0769405   0.03565   -0.0004282   -0.0007651
+Inflation     0.0356530   1.04664    0.0566280    0.0030502
+InterestRate -0.0004282   0.05663    0.0576356    0.0015914
+ExchangeRate -0.0007651   0.00305    0.0015914    0.0004080
+
+Correlation matrix of residuals:
+               Output Inflation InterestRate ExchangeRate
+Output        1.00000    0.1256     -0.00643      -0.1366
+Inflation     0.12564    1.0000      0.23056       0.1476
+InterestRate -0.00643    0.2306      1.00000       0.3282
+ExchangeRate -0.13656    0.1476      0.32816       1.0000
+
+
+
+MODEL STABILITY CHECK
+====================
+ [1] 0.8720418 0.8720418 0.8426230 0.8426230 0.8327517 0.8327517 0.8226781
+ [8] 0.8226781 0.7867318 0.7867318 0.7861953 0.7861953 0.7612695 0.7612695
+[15] 0.6620837 0.6620837 0.5987226 0.5987226 0.5032866 0.5032866
+All roots inside unit circle: TRUE 
+
+GRANGER CAUSALITY TESTS
+=======================
+Interest Rate Granger causes other variables:
+
+	Granger causality H0: InterestRate do not Granger-cause Output
+	Inflation ExchangeRate
+
+data:  VAR object var_model
+F-Test = 1.1635, df1 = 15, df2 = 212, p-value = 0.3025
+
+
+DIAGNOSTIC TESTS
+================
+Serial correlation test p-value: 
+Normality test p-value: 
+
+FORECAST ERROR VARIANCE DECOMPOSITION (10 periods)
+==================================================
+$Output
+         Output   Inflation InterestRate ExchangeRate
+ [1,] 1.0000000 0.000000000 0.0000000000   0.00000000
+ [2,] 0.9671116 0.003798368 0.0003131581   0.02877690
+ [3,] 0.9550502 0.007584846 0.0024088261   0.03495615
+ [4,] 0.8129854 0.015354414 0.0340530310   0.13760715
+ [5,] 0.7857909 0.016110239 0.0413823200   0.15671657
+ [6,] 0.7500040 0.053983210 0.0432804418   0.15273239
+ [7,] 0.7449382 0.053827624 0.0492575015   0.15197671
+ [8,] 0.7427530 0.053580721 0.0498647558   0.15380157
+ [9,] 0.7457162 0.052614506 0.0488021239   0.15286717
+[10,] 0.7457580 0.052350568 0.0485641296   0.15332726
+
+$Inflation
+          Output Inflation InterestRate ExchangeRate
+ [1,] 0.01578481 0.9842152   0.00000000 0.000000e+00
+ [2,] 0.01090581 0.9413375   0.04773057 2.615845e-05
+ [3,] 0.01531753 0.9339219   0.04736562 3.394976e-03
+ [4,] 0.02505477 0.8951697   0.04589232 3.388323e-02
+ [5,] 0.03096189 0.8870396   0.04443110 3.756743e-02
+ [6,] 0.03127900 0.8863102   0.04448574 3.792505e-02
+ [7,] 0.03894066 0.8804653   0.04413390 3.646013e-02
+ [8,] 0.04001258 0.8762228   0.04743007 3.633451e-02
+ [9,] 0.04486520 0.8701415   0.04697345 3.801984e-02
+[10,] 0.04574478 0.8690087   0.04691305 3.833344e-02
+
+$InterestRate
+            Output  Inflation InterestRate ExchangeRate
+ [1,] 4.134692e-05 0.05439044    0.9455682   0.00000000
+ [2,] 2.355407e-02 0.12035369    0.8448191   0.01127313
+ [3,] 3.233541e-02 0.35095437    0.5712247   0.04548557
+ [4,] 5.390402e-02 0.43735485    0.4259256   0.08281558
+ [5,] 5.313540e-02 0.45351979    0.4009192   0.09242558
+ [6,] 8.377374e-02 0.42473021    0.3887200   0.10277601
+ [7,] 1.124695e-01 0.40156996    0.3773492   0.10861140
+ [8,] 1.123261e-01 0.39851817    0.3774424   0.11171333
+ [9,] 1.127857e-01 0.39765784    0.3754939   0.11406254
+[10,] 1.171738e-01 0.39487342    0.3733764   0.11457631
+
+$ExchangeRate
+          Output  Inflation InterestRate ExchangeRate
+ [1,] 0.01864728 0.02758096   0.08805592    0.8657158
+ [2,] 0.03570101 0.02973180   0.09473009    0.8398371
+ [3,] 0.03616972 0.03319337   0.09610341    0.8345335
+ [4,] 0.03535815 0.03267595   0.11978984    0.8121761
+ [5,] 0.03462304 0.03241439   0.12714946    0.8058131
+ [6,] 0.13569906 0.03192729   0.12665356    0.7057201
+ [7,] 0.13680363 0.03255884   0.12570232    0.7049352
+ [8,] 0.13592951 0.03286543   0.12665737    0.7045477
+ [9,] 0.13509897 0.03267997   0.13247536    0.6997457
+[10,] 0.13866596 0.03331607   0.13190494    0.6961130
+
