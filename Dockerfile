@@ -6,13 +6,21 @@ RUN apt-get update && apt-get install -y \
     libssl-dev \
     libcurl4-openssl-dev \
     libfontconfig1-dev \
+    libxt-dev \
+    libjpeg-dev \
+    cmake \
+    libnlopt-dev \
     && rm -rf /var/lib/apt/lists/*
 
-# Install R packages
-# RUN R -e "install.packages(c('readxl', 'zoo', 'vars', 'ggplot2', 'dplyr', 'forecast'), repos='https://cloud.r-project.org')"
+# Install R packages (excluding non-R ones like 'reportlab')
+RUN R -e "install.packages(c( \
+  'readxl', 'zoo', 'vars', 'tseries', 'ggplot2', 'dplyr', 'tidyr', \
+  'ggpubr', 'urca', 'lmtest', 'sandwich', 'strucchange', 'stargazer', \
+  'openxlsx', 'forecast', 'lme4', 'pbkrtest', 'car', 'rstatix'), \
+  repos='https://cloud.r-project.org', Ncpus = 2)"
 
-# Install required R packages
-RUN R -e "install.packages(c('readxl', 'zoo', 'vars', 'tseries', 'ggplot2', 'dplyr', 'tidyr', 'ggpubr', 'urca', 'lmtest', 'sandwich', 'strucchange', 'MASS'), repos='https://cloud.r-project.org/')"
+# Install compatible MASS version manually
+RUN R -e "install.packages('https://cran.r-project.org/src/contrib/Archive/MASS/MASS_7.3-60.tar.gz', repos=NULL, type='source')"
 
 # Set working directory
 WORKDIR /app
@@ -21,4 +29,4 @@ WORKDIR /app
 COPY . /app
 
 # Default command
-CMD ["Rscript", "test.r"]
+CMD ["Rscript", "model.r"]

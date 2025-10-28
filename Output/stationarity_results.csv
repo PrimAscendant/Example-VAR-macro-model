@@ -1,0 +1,5 @@
+"Variable","Test_Statistic","Critical_Value_1pct","Critical_Value_5pct","Stationary"
+"Inflation",-2.961,-3.51,-2.89,TRUE
+"Interest_rate",-1.41,-3.51,-2.89,FALSE
+"RON_EUR",-1.282,-3.51,-2.89,FALSE
+"Unemp_rate",-1.36,-3.51,-2.89,FALSE

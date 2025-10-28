@@ -1,0 +1,238 @@
+================================================================================ 
+VAR MODEL SUMMARY
+================================================================================ 
+
+
+VAR Estimation Results:
+========================= 
+Endogenous variables: Inflation, Interest_rate, RON_EUR, Unemp_rate 
+Deterministic variables: const 
+Sample size: 73 
+Log Likelihood: 40.695 
+Roots of the characteristic polynomial:
+0.9807 0.9807 0.9512 0.9512 0.9342 0.9342 0.8867 0.8867 0.8829 0.8829 0.8804 0.8804 0.8737 0.8737 0.8554 0.8554 0.8403 0.8403 0.833 0.833 0.7899 0.7899 0.7693 0.7693 0.6748 0.6346 0.6346 0.3947
+Call:
+VAR(y = data_ts, p = optimal_lag, type = "const")
+
+
+Estimation results for equation Inflation: 
+========================================== 
+Inflation = Inflation.l1 + Interest_rate.l1 + RON_EUR.l1 + Unemp_rate.l1 + Inflation.l2 + Interest_rate.l2 + RON_EUR.l2 + Unemp_rate.l2 + Inflation.l3 + Interest_rate.l3 + RON_EUR.l3 + Unemp_rate.l3 + Inflation.l4 + Interest_rate.l4 + RON_EUR.l4 + Unemp_rate.l4 + Inflation.l5 + Interest_rate.l5 + RON_EUR.l5 + Unemp_rate.l5 + Inflation.l6 + Interest_rate.l6 + RON_EUR.l6 + Unemp_rate.l6 + Inflation.l7 + Interest_rate.l7 + RON_EUR.l7 + Unemp_rate.l7 + const 
+
+                 Estimate Std. Error t value Pr(>|t|)  
+Inflation.l1      0.40323    0.15084   2.673   0.0105 *
+Interest_rate.l1 -1.14573    0.74438  -1.539   0.1309  
+RON_EUR.l1        0.87222    2.00478   0.435   0.6656  
+Unemp_rate.l1    -0.10975    0.37328  -0.294   0.7701  
+Inflation.l2      0.24359    0.14873   1.638   0.1086  
+Interest_rate.l2  1.09955    1.31959   0.833   0.4092  
+RON_EUR.l2       -0.69999    2.78185  -0.252   0.8025  
+Unemp_rate.l2    -0.44843    0.46475  -0.965   0.3399  
+Inflation.l3      0.14095    0.18895   0.746   0.4596  
+Interest_rate.l3  0.13172    1.25832   0.105   0.9171  
+RON_EUR.l3        1.78784    2.66105   0.672   0.5052  
+Unemp_rate.l3     0.57083    0.46693   1.223   0.2280  
+Inflation.l4      0.39435    0.18956   2.080   0.0433 *
+Interest_rate.l4 -0.49093    0.98740  -0.497   0.6215  
+RON_EUR.l4       -3.54317    2.66382  -1.330   0.1903  
+Unemp_rate.l4    -0.39121    0.45148  -0.866   0.3909  
+Inflation.l5      0.01451    0.18972   0.076   0.9394  
+Interest_rate.l5  0.74170    0.90470   0.820   0.4167  
+RON_EUR.l5        3.64223    2.67205   1.363   0.1798  
+Unemp_rate.l5     0.30853    0.44622   0.691   0.4929  
+Inflation.l6     -0.34092    0.18750  -1.818   0.0758 .
+Interest_rate.l6 -0.75467    0.78294  -0.964   0.3404  
+RON_EUR.l6       -4.48100    2.67388  -1.676   0.1009  
+Unemp_rate.l6     0.27672    0.49401   0.560   0.5782  
+Inflation.l7      0.13990    0.18715   0.748   0.4587  
+Interest_rate.l7  0.34749    0.35625   0.975   0.3347  
+RON_EUR.l7        2.21277    1.91851   1.153   0.2550  
+Unemp_rate.l7    -0.41590    0.40039  -1.039   0.3046  
+const             2.65228    3.20426   0.828   0.4123  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+Residual standard error: 1.015 on 44 degrees of freedom
+Multiple R-Squared: 0.5566,	Adjusted R-squared: 0.2745 
+F-statistic: 1.973 on 28 and 44 DF,  p-value: 0.02117 
+
+
+Estimation results for equation Interest_rate: 
+============================================== 
+Interest_rate = Inflation.l1 + Interest_rate.l1 + RON_EUR.l1 + Unemp_rate.l1 + Inflation.l2 + Interest_rate.l2 + RON_EUR.l2 + Unemp_rate.l2 + Inflation.l3 + Interest_rate.l3 + RON_EUR.l3 + Unemp_rate.l3 + Inflation.l4 + Interest_rate.l4 + RON_EUR.l4 + Unemp_rate.l4 + Inflation.l5 + Interest_rate.l5 + RON_EUR.l5 + Unemp_rate.l5 + Inflation.l6 + Interest_rate.l6 + RON_EUR.l6 + Unemp_rate.l6 + Inflation.l7 + Interest_rate.l7 + RON_EUR.l7 + Unemp_rate.l7 + const 
+
+                   Estimate Std. Error t value Pr(>|t|)    
+Inflation.l1      0.0697712  0.0317530   2.197  0.03331 *  
+Interest_rate.l1  1.2867733  0.1566955   8.212 2.01e-10 ***
+RON_EUR.l1        0.8470980  0.4220163   2.007  0.05089 .  
+Unemp_rate.l1    -0.1290430  0.0785773  -1.642  0.10767    
+Inflation.l2      0.1437101  0.0313083   4.590 3.68e-05 ***
+Interest_rate.l2 -0.2063505  0.2777807  -0.743  0.46152    
+RON_EUR.l2       -2.0166150  0.5855925  -3.444  0.00127 ** 
+Unemp_rate.l2     0.0705232  0.0978330   0.721  0.47481    
+Inflation.l3      0.0812855  0.0397751   2.044  0.04701 *  
+Interest_rate.l3 -0.3453325  0.2648835  -1.304  0.19911    
+RON_EUR.l3        1.1482512  0.5601648   2.050  0.04637 *  
+Unemp_rate.l3     0.0247482  0.0982911   0.252  0.80238    
+Inflation.l4     -0.0077437  0.0399028  -0.194  0.84702    
+Interest_rate.l4  0.0940719  0.2078521   0.453  0.65307    
+RON_EUR.l4        0.0001576  0.5607479   0.000  0.99978    
+Unemp_rate.l4     0.0574558  0.0950397   0.605  0.54859    
+Inflation.l5     -0.0140199  0.0399366  -0.351  0.72722    
+Interest_rate.l5  0.0507854  0.1904438   0.267  0.79097    
+RON_EUR.l5       -0.5606760  0.5624789  -0.997  0.32431    
+Unemp_rate.l5    -0.2459906  0.0939319  -2.619  0.01206 *  
+Inflation.l6      0.0256564  0.0394695   0.650  0.51905    
+Interest_rate.l6  0.1713452  0.1648133   1.040  0.30419    
+RON_EUR.l6       -0.3334639  0.5628645  -0.592  0.55659    
+Unemp_rate.l6     0.1311792  0.1039921   1.261  0.21380    
+Inflation.l7      0.0446357  0.0393960   1.133  0.26335    
+Interest_rate.l7 -0.1271842  0.0749930  -1.696  0.09696 .  
+RON_EUR.l7        0.6681065  0.4038549   1.654  0.10518    
+Unemp_rate.l7     0.0979195  0.0842847   1.162  0.25159    
+const             1.0035316  0.6745134   1.488  0.14394    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+Residual standard error: 0.2136 on 44 degrees of freedom
+Multiple R-Squared: 0.9962,	Adjusted R-squared: 0.9938 
+F-statistic: 413.5 on 28 and 44 DF,  p-value: < 2.2e-16 
+
+
+Estimation results for equation RON_EUR: 
+======================================== 
+RON_EUR = Inflation.l1 + Interest_rate.l1 + RON_EUR.l1 + Unemp_rate.l1 + Inflation.l2 + Interest_rate.l2 + RON_EUR.l2 + Unemp_rate.l2 + Inflation.l3 + Interest_rate.l3 + RON_EUR.l3 + Unemp_rate.l3 + Inflation.l4 + Interest_rate.l4 + RON_EUR.l4 + Unemp_rate.l4 + Inflation.l5 + Interest_rate.l5 + RON_EUR.l5 + Unemp_rate.l5 + Inflation.l6 + Interest_rate.l6 + RON_EUR.l6 + Unemp_rate.l6 + Inflation.l7 + Interest_rate.l7 + RON_EUR.l7 + Unemp_rate.l7 + const 
+
+                  Estimate Std. Error t value Pr(>|t|)    
+Inflation.l1      0.005377   0.010398   0.517 0.607679    
+Interest_rate.l1 -0.009298   0.051313  -0.181 0.857037    
+RON_EUR.l1        1.120192   0.138196   8.106 2.84e-10 ***
+Unemp_rate.l1     0.044595   0.025731   1.733 0.090082 .  
+Inflation.l2     -0.006232   0.010252  -0.608 0.546433    
+Interest_rate.l2  0.055756   0.090964   0.613 0.543069    
+RON_EUR.l2       -0.697292   0.191762  -3.636 0.000721 ***
+Unemp_rate.l2    -0.036923   0.032037  -1.152 0.255341    
+Inflation.l3      0.002808   0.013025   0.216 0.830317    
+Interest_rate.l3 -0.104077   0.086741  -1.200 0.236612    
+RON_EUR.l3        0.516762   0.183436   2.817 0.007229 ** 
+Unemp_rate.l3     0.011509   0.032187   0.358 0.722382    
+Inflation.l4     -0.017239   0.013067  -1.319 0.193889    
+Interest_rate.l4  0.131618   0.068065   1.934 0.059597 .  
+RON_EUR.l4       -0.063698   0.183626  -0.347 0.730327    
+Unemp_rate.l4    -0.007878   0.031122  -0.253 0.801341    
+Inflation.l5      0.016241   0.013078   1.242 0.220871    
+Interest_rate.l5 -0.192021   0.062364  -3.079 0.003571 ** 
+RON_EUR.l5        0.134994   0.184193   0.733 0.467511    
+Unemp_rate.l5    -0.072999   0.030760  -2.373 0.022068 *  
+Inflation.l6     -0.005525   0.012925  -0.427 0.671127    
+Interest_rate.l6  0.205984   0.053971   3.817 0.000419 ***
+RON_EUR.l6       -0.128147   0.184320  -0.695 0.490559    
+Unemp_rate.l6     0.075097   0.034054   2.205 0.032708 *  
+Inflation.l7      0.016054   0.012901   1.244 0.219929    
+Interest_rate.l7 -0.102242   0.024558  -4.163 0.000144 ***
+RON_EUR.l7       -0.016911   0.132249  -0.128 0.898831    
+Unemp_rate.l7    -0.011685   0.027600  -0.423 0.674105    
+const             0.665682   0.220881   3.014 0.004270 ** 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+Residual standard error: 0.06996 on 44 degrees of freedom
+Multiple R-Squared: 0.9846,	Adjusted R-squared: 0.9748 
+F-statistic: 100.5 on 28 and 44 DF,  p-value: < 2.2e-16 
+
+
+Estimation results for equation Unemp_rate: 
+=========================================== 
+Unemp_rate = Inflation.l1 + Interest_rate.l1 + RON_EUR.l1 + Unemp_rate.l1 + Inflation.l2 + Interest_rate.l2 + RON_EUR.l2 + Unemp_rate.l2 + Inflation.l3 + Interest_rate.l3 + RON_EUR.l3 + Unemp_rate.l3 + Inflation.l4 + Interest_rate.l4 + RON_EUR.l4 + Unemp_rate.l4 + Inflation.l5 + Interest_rate.l5 + RON_EUR.l5 + Unemp_rate.l5 + Inflation.l6 + Interest_rate.l6 + RON_EUR.l6 + Unemp_rate.l6 + Inflation.l7 + Interest_rate.l7 + RON_EUR.l7 + Unemp_rate.l7 + const 
+
+                  Estimate Std. Error t value Pr(>|t|)    
+Inflation.l1     -0.057792   0.061701  -0.937   0.3540    
+Interest_rate.l1 -0.102629   0.304481  -0.337   0.7377    
+RON_EUR.l1        1.462282   0.820037   1.783   0.0815 .  
+Unemp_rate.l1     0.818950   0.152687   5.364 2.88e-06 ***
+Inflation.l2      0.043005   0.060836   0.707   0.4834    
+Interest_rate.l2  0.004160   0.539767   0.008   0.9939    
+RON_EUR.l2       -0.772958   1.137888  -0.679   0.5005    
+Unemp_rate.l2    -0.035091   0.190103  -0.185   0.8544    
+Inflation.l3      0.050036   0.077289   0.647   0.5207    
+Interest_rate.l3  0.244193   0.514705   0.474   0.6375    
+RON_EUR.l3        1.840688   1.088478   1.691   0.0979 .  
+Unemp_rate.l3     0.048737   0.190993   0.255   0.7998    
+Inflation.l4     -0.018482   0.077537  -0.238   0.8127    
+Interest_rate.l4 -0.046126   0.403886  -0.114   0.9096    
+RON_EUR.l4       -1.410265   1.089611  -1.294   0.2023    
+Unemp_rate.l4    -0.080094   0.184675  -0.434   0.6666    
+Inflation.l5      0.117620   0.077602   1.516   0.1368    
+Interest_rate.l5 -0.145712   0.370059  -0.394   0.6957    
+RON_EUR.l5       -0.044336   1.092975  -0.041   0.9678    
+Unemp_rate.l5    -0.021069   0.182523  -0.115   0.9086    
+Inflation.l6     -0.044469   0.076695  -0.580   0.5650    
+Interest_rate.l6  0.089180   0.320255   0.278   0.7820    
+RON_EUR.l6       -0.843939   1.093724  -0.772   0.4445    
+Unemp_rate.l6     0.320853   0.202071   1.588   0.1195    
+Inflation.l7     -0.055987   0.076552  -0.731   0.4684    
+Interest_rate.l7  0.027045   0.145722   0.186   0.8536    
+RON_EUR.l7       -0.005169   0.784746  -0.007   0.9948    
+Unemp_rate.l7    -0.118114   0.163777  -0.721   0.4746    
+const            -1.071433   1.310674  -0.817   0.4181    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+Residual standard error: 0.4151 on 44 degrees of freedom
+Multiple R-Squared: 0.9558,	Adjusted R-squared: 0.9276 
+F-statistic: 33.96 on 28 and 44 DF,  p-value: < 2.2e-16 
+
+
+
+Covariance matrix of residuals:
+              Inflation Interest_rate  RON_EUR Unemp_rate
+Inflation       1.02988      0.068356 0.019038  -0.068074
+Interest_rate   0.06836      0.045636 0.004238  -0.008349
+RON_EUR         0.01904      0.004238 0.004894   0.004353
+Unemp_rate     -0.06807     -0.008349 0.004353   0.172314
+
+Correlation matrix of residuals:
+              Inflation Interest_rate RON_EUR Unemp_rate
+Inflation        1.0000       0.31530  0.2682   -0.16159
+Interest_rate    0.3153       1.00000  0.2836   -0.09415
+RON_EUR          0.2682       0.28358  1.0000    0.14989
+Unemp_rate      -0.1616      -0.09415  0.1499    1.00000
+
+
+
+
+================================================================================ 
+VARIANCE-COVARIANCE MATRIX
+================================================================================ 
+
+                Inflation Interest_rate     RON_EUR   Unemp_rate
+Inflation      1.02988145   0.068356212 0.019038477 -0.068073856
+Interest_rate  0.06835621   0.045636443 0.004237927 -0.008349409
+RON_EUR        0.01903848   0.004237927 0.004893811  0.004352542
+Unemp_rate    -0.06807386  -0.008349409 0.004352542  0.172313644
+
+
+================================================================================ 
+CORRELATION MATRIX
+================================================================================ 
+
+               Inflation Interest_rate   RON_EUR  Unemp_rate
+Inflation      1.0000000    0.31530327 0.2681729 -0.16159462
+Interest_rate  0.3153033    1.00000000 0.2835789 -0.09415426
+RON_EUR        0.2681729    0.28357891 1.0000000  0.14988547
+Unemp_rate    -0.1615946   -0.09415426 0.1498855  1.00000000
+
+
+================================================================================ 
+CHOLESKY DECOMPOSITION
+================================================================================ 
+
+                Inflation Interest_rate    RON_EUR Unemp_rate
+Inflation      1.01483075    0.00000000 0.00000000  0.0000000
+Interest_rate  0.06735725    0.20272998 0.00000000  0.0000000
+RON_EUR        0.01876025    0.01467118 0.06577706  0.0000000
+Unemp_rate    -0.06707902   -0.01889780 0.08951775  0.3993038
